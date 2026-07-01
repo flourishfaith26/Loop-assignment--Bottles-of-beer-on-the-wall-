@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="show"></div>
+</body>
+<script>
+    for(let i = 1; i<=150; i++) {
+    if(i % 3 == 0 && i % 5 == 0) {
+        console.log(`${i} is FizzBuzz`);
+    } else if( i % 3 == 0) {
+        console.log(`${i} is Fuzz`);
+    } else if( i % 5 == 0) {
+        console.log(`${i} is Buzz`);
+    } else {
+        console.log(`${i} Neither Fizz Nor Buzz`);
+        
+    }   
+    
+    }
+
+
+
+
+    for(let i = 99; i >= 0; i--) {
+      if ( i > 1) {
+        console.log(`${i} bottles of beer on the wall. ${i} bottles of beer. Take one down and pass it around. ${i - 1} bottles of beer on the wall.`);
+    show.innerHTML += `<p style="color:red"> ${i} bottles of beer on the wall. ${i} bottles of beer. Take one down and pass it around. ${i - 1} bottles of beer on the wall.</p>` 
+    }
+    else if ( i == 1) {
+        show.innerHTML += `<p style= "color: red;">${i} bottles of beer on the wall. ${i} bottles of beer. Take one down and pass it around. No more bottles of beer on the wall.</p>`
+    }
+      
+      else {
+        console.log(`No more bottles of beer on the wall, no more bottles of beer. Go to the store and buy some more. 99 bottles of beer on the wall.`);
+      show.innerHTML += `<p style="color:red">No more bottles of beer on the wall, no more bottles of beer. Go to the store and buy some more. 99 bottles of beer on the wall.</p>`  
+    }
+        
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+</html>
